@@ -36,3 +36,5 @@ see for example *eventtypes/event/workflowwebhook/workflowwebhooktype.php*
  - trigger filter configurations
  - payload configurations 
  - worker evolutions
+
+**Official status:** Officially Approved for Exponential 6.
