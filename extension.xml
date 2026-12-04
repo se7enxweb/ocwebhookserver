@@ -2,7 +2,7 @@
 <extension name="ocwebhookserver">
     <metadata>
         <name>ocwebhookserver</name>
-        <version>1.7.1</version>
+        <version>1.7.2</version>
         <status>approved</status>
         <copyright>Copyright (C) OpencontentCoop; Copyright (C) 2026 7x</copyright>
         <license>as stated by the original authors</license>

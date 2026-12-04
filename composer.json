@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/ocwebhookserver-ls",
-    "description": "Opencontent Webhook Server",
+    "name": "se7enxweb/ocwebhookserver",
+    "description": "Sends outgoing webhooks from Exponential when content events happen.",
     "type": "exponential-extension",
     "authors": [        
         {

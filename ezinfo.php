@@ -11,7 +11,7 @@ class ocwebhookserverInfo
     public static function info()
     {
         return array( 'Name' => "ocwebhookserver",
-                      'Version' => "1.7.1",
+                      'Version' => "1.7.2",
                       'Official status' => "Approved",
                       'Copyright' => "Copyright (C) OpencontentCoop; Copyright (C) 2026 7x",
                       'License' => "as stated by the original authors",
